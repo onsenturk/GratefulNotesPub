@@ -3,7 +3,7 @@
 Thanks for using **Grateful Notes**. If you need help or want to report a bug, you can reach us here:
 
 - **Email:** grateful.notes.app@gmail.com
-- **Repository issues:** https://github.com/<username>/<repo>/issues
+- **Repository issues:** https://github.com/onsenturk/GratefulNotesPub/issues
 
 ## Common Questions
 
